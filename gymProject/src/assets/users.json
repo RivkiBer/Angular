@@ -1,0 +1,53 @@
+[
+  {
+    "username": "רבקי כהן",
+    "password": "1234",
+    "role": "teacher"
+  },
+  {
+    "username": "אילה לוי",
+    "password": "9876",
+    "role": "secretary"
+  },
+  {
+    "username": "שני ישראלי",
+    "password": "5678",
+    "role": "teacher"
+  },
+  {
+    "username": "שרה פרידמן",
+    "password": "4321",
+    "role": "secretary"
+  },
+  {
+    "username": "ברכה שוורצמן",   
+    "password": "2468",
+    "role": "teacher"
+  },
+  {
+    "username": "אפרת לוי",
+    "password": "1357",
+    "role": "teacher"
+  },
+  {
+    "username": "תמר נחום",
+    "password": "7890",
+    "role": "teacher"
+  },
+  {
+    "username": "נועה הורן",
+    "password": "1122",
+    "role": "teacher" 
+  },
+  {
+    "username": "דנה שניר",
+    "password": "3344",
+    "role": "secretary"
+  },
+  {
+    "username": "רונית פלדמן",  
+    "password": "5566",
+    "role": "secretary"
+  }
+
+]
